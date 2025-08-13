@@ -22,4 +22,10 @@ spring:
         generate-statistics: true
   main:
     banner-mode: "LOG"
-    allow-bean-definition-overriding: true		
+    allow-bean-definition-overriding: true
+
+client:
+  authorization-service:
+    url: https://run.mocky.io/v3/
+  notification-service:
+    url: https://run.mocky.io/v3/
